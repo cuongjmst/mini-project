@@ -41,7 +41,10 @@ jobs:
         run: npm ci
 
       - name: Check ESLint
-        run: npm run lint
+        run: npm run lint:ci
+
+      - name: Run Type Check
+        run: npm run type-check
 
       - name: Check Prettier Formatting
         run: npm run format:check
