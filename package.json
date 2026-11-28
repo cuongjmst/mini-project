@@ -8,6 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint src",
+    "lint:ci": "eslint src --max-warnings=0",
+    "type-check": "tsc --noEmit",
     "format:check": "prettier --check \"src/**/*.{js,css}\" index.html",
     "format": "prettier --write \"src/**/*.{js,css}\" index.html",
     "test": "vitest run"
@@ -17,6 +19,7 @@
     "eslint": "^9.39.4",
     "globals": "^16.0.0",
     "prettier": "^3.5.3",
+    "typescript": "^7.0.2",
     "vite": "^8.4.0",
     "vitest": "^3.2.4"
   }
