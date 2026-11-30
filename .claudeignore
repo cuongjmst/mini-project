@@ -1,0 +1,28 @@
+# Thư mục build & dependencies
+target/
+bin/
+obj/
+node_modules/
+.gradle/
+.mvn/
+dist/
+build/
+
+# File SQL dump, migration cũ & log khổng lồ
+*.sql.bak
+**/db/migration/V1__*
+**/logs/
+*.log
+*.out
+
+# File tài liệu, template báo cáo & binary
+*.pdf
+*.xlsx
+*.docx
+*.jrxml
+*.jasper
+*.jar
+*.war
+*.dll
+*.exe
+.git/
