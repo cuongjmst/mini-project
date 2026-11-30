@@ -1,28 +1,19 @@
-# Thư mục build & dependencies
-target/
-bin/
-obj/
+# Thư mục thư viện & build
 node_modules/
-.gradle/
-.mvn/
 dist/
-build/
-
-# File SQL dump, migration cũ & log khổng lồ
-*.sql.bak
-**/db/migration/V1__*
-**/logs/
-*.log
-*.out
-
-# File tài liệu, template báo cáo & binary
-*.pdf
-*.xlsx
-*.docx
-*.jrxml
-*.jasper
-*.jar
-*.war
-*.dll
-*.exe
+dist-ssr/
 .git/
+
+# File lock, cache & logs
+package-lock.json
+*.log
+*.min.js
+*.map
+.claude/cache/
+
+# Tài nguyên tĩnh & thư mục skill (tránh đọc thừa nếu không cần)
+.agents/
+public/
+*.png
+*.jpg
+*.svg
