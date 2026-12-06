@@ -1,13 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mini-project</title>
+    <title>Danh bạ người dùng</title>
   </head>
   <body>
-    <div id="app"></div>
+    <header class="header">
+      <h1>Danh bạ người dùng</h1>
+      <span id="loading" class="loading">Đang tải...</span>
+    </header>
+
+    <button id="toggle-loading">Bật/tắt loading (để test)</button>
+
+    <ul class="user-list">
+      <li class="user-card">
+        <h3>Nguyễn Văn An</h3>
+        <p>an@example.com</p>
+        <button class="detail-btn">Xem chi tiết</button>
+        <button class="copy-btn">Sao chép email</button>
+      </li>
+      <li class="user-card">
+        <h3>Trần Thị Bình</h3>
+        <p>binh@example.com</p>
+        <button class="detail-btn">Xem chi tiết</button>
+        <button class="copy-btn">Sao chép email</button>
+      </li>
+    </ul>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <h2>Chi tiết người dùng</h2>
+        <p>Thông tin chi tiết sẽ được thêm ở các bài sau.</p>
+        <button id="close-btn">Đóng</button>
+      </div>
+    </div>
+
+    <div id="toast" class="toast">Đã sao chép email!</div>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

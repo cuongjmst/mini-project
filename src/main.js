@@ -1,24 +1,33 @@
 import './style.css';
-import { setupCounter } from './counter.js';
 
-const app = document.querySelector('#app');
-if (app) {
-  app.innerHTML = `
-    <div>
-      <h1>Mini Project</h1>
-      <div class="card">
-        <button id="counter" type="button"></button>
-      </div>
-      <p class="read-the-docs">
-        Vite + Vanilla JS với quy trình CI/CD tự động
-      </p>
-    </div>
-  `;
+/**
+ * @param {string} id
+ */
+function getEl(id) {
+  const el = document.getElementById(id);
+  if (!el) throw new Error(`Không tìm thấy phần tử với id: ${id}`);
+  return el;
 }
 
-const counterBtn = /** @type {HTMLButtonElement | null} */ (
-  document.querySelector('#counter')
+const modal = getEl('modal');
+const toast = getEl('toast');
+const loading = getEl('loading');
+
+document.querySelectorAll('.detail-btn').forEach((btn) => {
+  btn.addEventListener('click', () => modal.classList.add('is-open'));
+});
+
+getEl('close-btn').addEventListener('click', () =>
+  modal.classList.remove('is-open')
 );
-if (counterBtn) {
-  setupCounter(counterBtn);
-}
+
+document.querySelectorAll('.copy-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    toast.classList.add('is-visible');
+    setTimeout(() => toast.classList.remove('is-visible'), 2000);
+  });
+});
+
+getEl('toggle-loading').addEventListener('click', () => {
+  loading.classList.toggle('is-active');
+});

@@ -9,7 +9,7 @@ Yêu cầu nhiệm vụ: $ARGUMENTS
 Thực hiện quy trình 4 bước sau:
 
 1. **Cập nhật & Tra cứu bản đồ (0 Token):**
-   - Chạy `python .claude/tools/repo_graph.py`.
+   - Chạy `python .claude/tools/repo_graph.py`
    - Đọc `.claude/cache/01_index.md` và dùng `Grep` trên `.claude/cache/02_graph.md` để tìm tất cả các file liên quan trực tiếp VÀ gián tiếp (HTML `id`/`class`, CSS selectors, JS modules trong `src/`, và config như `vite.config.js`, `tsconfig.json`, `.github/workflows/deploy.yml`).
 
 2. **Đánh giá độ ảnh hưởng (Impact Analysis):**

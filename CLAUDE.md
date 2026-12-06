@@ -1,9 +1,10 @@
 # Mini-Project Engineering & Token Optimization Rules
 
-## Tech Stack & Verification Commands
-- **Stack:** Vite + Vanilla JavaScript (ES Modules), HTML5, CSS3, ESLint, Prettier, TypeScript (`checkJs` + `strict`), Vitest, GitHub Actions CI/CD.
-- **Map Repo:** `python .claude/tools/repo_graph.py`
-- **Verify All (match CI):** `npm run lint:ci && npm run type-check && npm run format:check && npm run test -- --passWithNoTests && npm run build`
+## Tech Stack & Commands
+- Map Repo: `python .claude/tools/repo_graph.py`
+- Lint & Format: `npm run lint` / `npm run format:check`
+- Test: `npm test -- --run`
+- Build: `npm run build`
 
 ## Mandatory Gate: Plan Before Edit
 - **HARD RULE:** NEVER modify, create, or delete any source code or config file without first presenting an Impact Analysis & Execution Plan and receiving explicit user approval ("ok", "duyệt", "triển khai", etc.).

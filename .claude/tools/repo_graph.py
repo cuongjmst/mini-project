@@ -3,7 +3,8 @@ import re
 from pathlib import Path
 
 IGNORE_DIRS = {
-    '.git', 'node_modules', 'dist', 'dist-ssr', '.claude', '.agents', '__pycache__'
+    '.git', 'node_modules', 'dist', 'build', '.claude',
+    '.agents', '.vitest-cache', '__pycache__', '.idea', '.vscode'
 }
 IGNORE_FILES = {'package-lock.json'}
 CODE_EXTS = {'.js', '.ts', '.jsx', '.tsx', '.css', '.html', '.yml', '.yaml'}

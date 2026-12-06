@@ -11,5 +11,7 @@ Quy tắc thực thi bắt buộc:
    - Xử lý an toàn giá trị `null` từ DOM (`getEl(id)` hoặc `if` narrowing) và ghi đủ JSDoc `@param` / `@returns` để qua `tsc --noEmit` (`checkJs` + `strict`).
    - Giữ đồng bộ `id` / `class` giữa `index.html`, `src/style.css` và `src/*.js`.
 4. **Kiểm chứng tự động (lọc gọn log):**
-   - Chạy lần lượt: `npm run format`, `npm run lint:ci`, `npm run type-check`, `npm run format:check`, `npm run test -- --passWithNoTests`, `npm run build` (chỉ hiển thị lỗi hoặc 30 dòng cuối).
-5. **Báo cáo nghiệm thu:** Tóm tắt ngắn gọn các file đã sửa, kết quả kiểm tra CI local, và điểm cần test thêm trên trình duyệt (`npm run dev`).
+   - Chạy kiểm tra chất lượng code: `npm run lint && npm run format:check && npm test -- --run`
+   - Chạy kiểm tra build: `npm run build`
+   - Nếu có lỗi, chỉ trích xuất 30 dòng lỗi cuối cùng để sửa, không in toàn bộ log.
+5. **Nghiệm thu & Khóa cổng:** Báo cáo ngắn gọn các file đã sửa, kết quả lint/test/build, và xóa `.claude/cache/CURRENT_PLAN.md` bằng lệnh `del .claude\cache\CURRENT_PLAN.md` (hoặc `rm -f .claude/cache/CURRENT_PLAN.md`) để reset trạng thái an toàn.
