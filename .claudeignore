@@ -1,0 +1,20 @@
+# Thư mục thư viện & build
+node_modules/
+dist/
+dist-ssr/
+.git/
+
+# File lock, cache & logs
+package-lock.json
+*.log
+*.min.js
+*.map
+.claude/cache/
+
+# Tài nguyên tĩnh & thư mục skill (tránh đọc thừa nếu không cần)
+.agents/
+public/
+*.png
+*.jpg
+*.svg
+.agents/
